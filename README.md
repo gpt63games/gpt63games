@@ -1,16 +1,15 @@
-## Hi there 👋
+# GPT-6.3 游戏合集
 
-<!--
-**gpt63games/gpt63games** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**120 款精选，站内直接玩。**
 
-Here are some ideas to get you started:
+👉 [立即游玩：https://gpt63games.pages.dev/](https://gpt63games.pages.dev/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 亮点
+
+- 120 款精选游戏，站内直接玩
+- 支持分类浏览与搜索，快速找到想玩的游戏
+- 热门推荐：《霓虹雨夜》等
+
+## 说明
+
+本合集为精选整理，游戏版权归原作者所有。
